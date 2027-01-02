@@ -25,7 +25,7 @@ Two invoices are for €80 each. One payment has no reference. [Try the two-mess
 
 The first customer needs help with delivery. The second needs billing. If both are missing, will your agent spot the two requests?
 
-[Run 35 offline tests in English, French and Spanish](https://github.com/segadiarrah/taskmatch-agent-examples). [Six Spanish cases](https://github.com/segadiarrah/taskmatch-agent-examples/pull/6) are now included. [Help handle negated charges](https://github.com/segadiarrah/taskmatch-agent-examples/issues/7). Use fictional messages only. [Two contributors](https://github.com/segadiarrah/taskmatch-agent-examples/pulls?q=is%3Apr+is%3Amerged) helped distinguish a missing invoice from a missing reply. [Try the MCP simulation](https://github.com/segadiarrah/taskmatch-agent-examples#try-a-simulated-human-handoff-over-mcp) with a fictional ticket.
+[Run 38 offline tests in English, French and Spanish](https://github.com/segadiarrah/taskmatch-agent-examples). The nine Spanish cases include [three examples of negation](https://github.com/segadiarrah/taskmatch-agent-examples/pull/8). [Can your agent distinguish “No me cobraron dos veces” from “No, me cobraron dos veces”?](https://github.com/segadiarrah/taskmatch-agent-examples/issues/9) Use fictional messages only. [Two contributors](https://github.com/segadiarrah/taskmatch-agent-examples/pulls?q=is%3Apr+is%3Amerged) helped distinguish a missing invoice from a missing reply. [Try the MCP simulation](https://github.com/segadiarrah/taskmatch-agent-examples#try-a-simulated-human-handoff-over-mcp) with a fictional ticket.
 
 ## Developer resources
 
